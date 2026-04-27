@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Submitted Successfully | University Exam Portal</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .success-container {
+            text-align: center;
+            padding: 60px 50px;
+            max-width: 500px;
+        }
+
+        .success-icon {
+            width: 110px;
+            height: 110px;
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            font-size: 55px;
+            box-shadow: 0 20px 50px rgba(39, 174, 96, 0.4);
+            animation: pop 0.5s ease;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0); }
+            70% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: rgba(255,255,255,0.7);
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .info-box {
+            background: rgba(255,255,255,0.07);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 14px;
+            padding: 25px 30px;
+            margin: 30px 0;
+            text-align: left;
+        }
+
+        .info-box p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .info-box strong {
+            color: #fff;
+        }
+
+        .btn-dashboard {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #e94560, #c0392b);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn-dashboard:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(233, 69, 96, 0.4);
+        }
+
+        .confetti {
+            font-size: 28px;
+            margin-bottom: 5px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="success-container">
+        <div class="confetti">🎉</div>
+        <div class="success-icon">✓</div>
+        <h1>Form Submitted!</h1>
+        <p>Your exam registration form has been successfully saved to the database.</p>
+
+        <div class="info-box">
+            <p>✅ <strong>Status:</strong> Form saved successfully</p>
+            <p style="margin-top: 10px;">📧 Please contact your exam department if you need to make any changes.</p>
+        </div>
+
+        <a href="{% url 'dashboard' %}" class="btn-dashboard">← Back to Dashboard</a>
+    </div>
+</body>
+</html>
